@@ -365,7 +365,7 @@
 #entry(
   [Scholarship Recipient],
   subtitle: link("http://www.sffl.or.kr/")[The Scholarship Foundation for Future Leaders],
-  aside: [2026],
+  aside: [2026 - Present],
   gap: 8pt,
 )
 

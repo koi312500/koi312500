@@ -571,8 +571,8 @@ export const projects: Project[] = [
 
 export const timeline: TimelineItem[] = [
   {
-    period: "2026",
-    dateRanges: [{ start: "2026-12", end: "2026-12" }],
+    period: "2026 - Present",
+    dateRanges: [{ start: "2026-12", end: "present" }],
     title: { en: "Scholarship Recipient, The Scholarship Foundation for Future Leaders", ko: "미래인재육성장학금" },
     category: { en: "Scholarship", ko: "장학금" },
     kind: "education",
