@@ -573,12 +573,12 @@ export const timeline: TimelineItem[] = [
   {
     period: "2026 - Present",
     dateRanges: [{ start: "2026-12", end: "present" }],
-    title: { en: "Scholarship Recipient, The Scholarship Foundation for Future Leaders", ko: "미래인재육성장학금" },
+    title: { en: "Scholarship Recipient, The Scholarship Foundation for Future Leaders", ko: "미래인재육성재단 장학생" },
     category: { en: "Scholarship", ko: "장학금" },
     kind: "education",
     summary: {
-      en: "Selected for the foundation's undergraduate scholarship.",
-      ko: "미래인재육성재단 장학생으로 선발되었습니다.",
+      en: "The foundation awards this scholarship to undergraduates with clear academic goals, concrete study plans, and the potential to contribute to society.",
+      ko: "미래인재육성장학금은 뚜렷한 목표와 구체적인 학업 계획을 갖추고 사회에 기여할 잠재력이 있는 대학생에게 수여됩니다.",
     },
     externalLink: {
       href: "http://www.sffl.or.kr/",
