@@ -651,8 +651,8 @@ export const timeline: TimelineItem[] = [
     category: { en: "Problem Solving", ko: "Problem Solving" },
     kind: "problem-solving",
     summary: {
-      en: "Placed 28th of 60 finalist teams after advancing from a 149-team preliminary field.",
-      ko: "149개 예선 참가 팀 중 본선에 진출해 60개 본선 팀 가운데 28위를 기록했습니다.",
+      en: "Team CENSORED!! placed 28th of 60 finalist teams after advancing from a 149-team preliminary field.",
+      ko: "CENSORED!! 팀으로 149개 팀이 참가한 예선을 통과해 본선 60개 팀 중 28위를 기록했습니다.",
     },
   },
   {
