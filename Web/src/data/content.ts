@@ -636,8 +636,8 @@ export const timeline: TimelineItem[] = [
     category: { en: "Problem Solving", ko: "Problem Solving" },
     kind: "problem-solving",
     summary: {
-      en: "Placed 40th overall with DGIST team CENSORED!!.",
-      ko: "DGIST 팀 CENSORED!!로 출전해 전체 40위를 기록했습니다.",
+      en: "40th of 81 teams in the Seoul regional with team CENSORED!! (DGIST). The preliminary scoreboard listed 213 teams.",
+      ko: "DGIST 소속 CENSORED!! 팀으로 본선 81팀 중 40위를 기록했습니다. 예선 순위표에는 213팀이 올랐습니다.",
     },
     externalLink: {
       href: "https://static.icpckorea.net/2026/regional/scoreboard/",
@@ -651,8 +651,8 @@ export const timeline: TimelineItem[] = [
     category: { en: "Problem Solving", ko: "Problem Solving" },
     kind: "problem-solving",
     summary: {
-      en: "Team CENSORED!! placed 28th of 60 finalist teams after advancing from a 149-team preliminary field.",
-      ko: "CENSORED!! 팀으로 149개 팀이 참가한 예선을 통과해 본선 60개 팀 중 28위를 기록했습니다.",
+      en: "28th of 60 teams in the final with team CENSORED!! after advancing from a 149-team preliminary field.",
+      ko: "본선 60팀 중 28위. CENSORED!! 팀으로 149팀이 참가한 예선을 통과했습니다.",
     },
   },
   {
