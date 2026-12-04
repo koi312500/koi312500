@@ -198,7 +198,7 @@
 #entry(
   [UCPC 2026 Final Round],
   aside: [Finalist - 28th of 60 teams; 149 preliminary teams],
-  subtitle: [Collegiate Team Programming Contest],
+  subtitle: [Team: CENSORED!!],
   date: [2026],
 )
 
