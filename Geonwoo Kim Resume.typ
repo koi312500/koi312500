@@ -21,13 +21,13 @@
   ]
   if counter(page).get().first() == 1 {
     place(top + left, dx: 0.8mm, dy: 344.5mm)[
-      #line(length: 104mm, angle: -60deg, stroke: (paint: slate.transparentize(86%), thickness: 1.45mm, cap: "round"))
+      #line(length: 91mm, angle: -60deg, stroke: (paint: slate.transparentize(86%), thickness: 1.45mm, cap: "round"))
     ]
     place(top + left, dx: -3.6mm, dy: 330.2mm)[
-      #line(length: 101mm, angle: -60deg, stroke: (paint: slate.transparentize(69%), thickness: 1.45mm, cap: "round"))
+      #line(length: 88mm, angle: -60deg, stroke: (paint: slate.transparentize(69%), thickness: 1.45mm, cap: "round"))
     ]
     place(top + left, dx: -6.7mm, dy: 313.6mm)[
-      #line(length: 70mm, angle: -60deg, stroke: (paint: slate.transparentize(80%), thickness: 1.45mm, cap: "round"))
+      #line(length: 57mm, angle: -60deg, stroke: (paint: slate.transparentize(80%), thickness: 1.45mm, cap: "round"))
     ]
   }
   if counter(page).get().first() == 2 {
@@ -190,16 +190,22 @@
 
 #entry(
   link("https://static.icpckorea.net/2026/regional/scoreboard/")[2026 ICPC Asia Seoul Regional],
-  aside: [40th overall],
-  subtitle: [DGIST Team: CENSORED!!],
+  aside: [40th of 81 teams],
+  subtitle: details(
+    [#text(fill: icon-teal)[Team CENSORED!!]],
+    [Asia Regional Team Programming Contest · 213 teams on the preliminary scoreboard],
+  ),
   date: [Nov 2026],
 )
 
 #entry(
   [UCPC 2026 Final Round],
-  aside: [Finalist - 28th of 60 teams; 149 preliminary teams],
-  subtitle: [Team: CENSORED!!],
-  date: [2026],
+  aside: [28th of 60 teams],
+  subtitle: details(
+    [#text(fill: icon-teal)[Team CENSORED!!]],
+    [Collegiate Team Programming Contest · 149 teams in preliminaries],
+  ),
+  date: [Jul 2026],
 )
 
 #entry(
