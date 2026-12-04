@@ -630,6 +630,21 @@ export const timeline: TimelineItem[] = [
     projectId: "jane-street-fttp-2026",
   },
   {
+    period: "Nov 2026",
+    dateRanges: [{ start: "2026-11", end: "2026-11" }],
+    title: { en: "2026 ICPC Asia Seoul Regional", ko: "2026 ICPC 서울 리저널 본선" },
+    category: { en: "Problem Solving", ko: "Problem Solving" },
+    kind: "problem-solving",
+    summary: {
+      en: "Placed 40th overall with DGIST team CENSORED!!.",
+      ko: "DGIST 팀 CENSORED!!로 출전해 전체 40위를 기록했습니다.",
+    },
+    externalLink: {
+      href: "https://static.icpckorea.net/2026/regional/scoreboard/",
+      label: { en: "Official scoreboard", ko: "공식 순위표" },
+    },
+  },
+  {
     period: "Jul 2026",
     dateRanges: [{ start: "2026-07", end: "2026-07" }],
     title: { en: "UCPC 2026 Final Round", ko: "UCPC 2026 본선" },

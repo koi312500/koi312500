@@ -189,6 +189,13 @@
 #section("COMPETITIVE PROGRAMMING")
 
 #entry(
+  link("https://static.icpckorea.net/2026/regional/scoreboard/")[2026 ICPC Asia Seoul Regional],
+  aside: [40th overall],
+  subtitle: [DGIST Team: CENSORED!!],
+  date: [Nov 2026],
+)
+
+#entry(
   [UCPC 2026 Final Round],
   aside: [Finalist - 28th of 60 teams; 149 preliminary teams],
   subtitle: [Collegiate Team Programming Contest],
