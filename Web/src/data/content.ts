@@ -134,12 +134,12 @@ export const projects: Project[] = [
     id: "dgist-cta-lab",
     kind: "activity" as const,
     title: { en: "DGIST CTA Lab", ko: "DGIST CTA Lab" },
-    period: "2026 Sep - Present",
+    period: "Sep - Dec 2026",
     category: { en: "Computational Theory and Applications Lab", ko: "계산 이론 및 응용 연구실" },
     role: { en: "Undergraduate Researcher", ko: "학부연구생" },
     summary: {
-      en: "Participating in algorithm theory research at DGIST CTA Lab as an undergraduate researcher.",
-      ko: "DGIST CTA Lab에서 학부연구생으로 알고리즘 이론 분야 연구에 참여하고 있습니다.",
+      en: "Worked on algorithm theory as an undergraduate researcher at DGIST CTA Lab.",
+      ko: "DGIST CTA Lab에서 학부연구생으로 알고리즘 이론 분야를 연구했습니다.",
     },
     outcome: { en: "Undergraduate Researcher", ko: "학부연구생" },
     details: [{
@@ -288,7 +288,7 @@ export const projects: Project[] = [
     id: "dgist-sns-supporters",
     kind: "activity" as const,
     title: { en: "2026 DGIST SNS Supporters", ko: "2026년 DGIST SNS 서포터즈" },
-    period: "Mar - Nov 2026",
+    period: "Mar - Dec 2026",
     category: { en: "Official social media content", ko: "공식 SNS 콘텐츠" },
     role: { en: "DGILOG Team Lead", ko: "DGILOG 팀장" },
     summary: {
@@ -296,13 +296,13 @@ export const projects: Project[] = [
       ko: "DGIST와 학교의 다양한 이야기를 알리는 공식 SNS 콘텐츠 활동입니다.",
     },
     outcome: {
-      en: "Leading content planning, production, and team coordination",
+      en: "Led content planning, production, and team coordination",
       ko: "콘텐츠 기획·제작과 팀 운영을 담당",
     },
     details: [
       {
-        en: "Leads team DGILOG throughout the 2026 program, coordinating topics and production for official social media posts.",
-        ko: "2026년 활동 기간 동안 DGILOG 팀을 이끌며 공식 SNS 게시물의 주제와 제작 과정을 조율하고 있습니다.",
+        en: "Led team DGILOG, coordinating topics and production for official social media posts.",
+        ko: "DGILOG 팀을 이끌며 공식 SNS 게시물의 주제와 제작 과정을 조율했습니다.",
       },
     ],
     stack: ["Content Planning", "Social Media", "Team Leadership"],
@@ -571,14 +571,29 @@ export const projects: Project[] = [
 
 export const timeline: TimelineItem[] = [
   {
-    period: "2026 Sep - Present",
-    dateRanges: [{ start: "2026-09", end: "present" }],
+    period: "2026",
+    dateRanges: [{ start: "2026-12", end: "2026-12" }],
+    title: { en: "Scholarship Recipient, The Scholarship Foundation for Future Leaders", ko: "미래인재육성장학금" },
+    category: { en: "Scholarship", ko: "장학금" },
+    kind: "education",
+    summary: {
+      en: "Selected for the foundation's undergraduate scholarship.",
+      ko: "미래인재육성재단 장학생으로 선발되었습니다.",
+    },
+    externalLink: {
+      href: "http://www.sffl.or.kr/",
+      label: { en: "Foundation website", ko: "재단 공식 홈페이지" },
+    },
+  },
+  {
+    period: "Sep - Dec 2026",
+    dateRanges: [{ start: "2026-09", end: "2026-12" }],
     title: { en: "DGIST CTA Lab", ko: "DGIST CTA Lab" },
     category: { en: "Research", ko: "Research" },
     kind: "research",
     summary: {
-      en: "Participating in algorithm theory research as an undergraduate researcher at DGIST CTA Lab (Computational Theory and Applications).",
-      ko: "DGIST CTA Lab(계산 이론 및 응용 연구실) 학부연구생으로 알고리즘 이론 분야 연구에 참여하고 있습니다.",
+      en: "Worked on algorithm theory as an undergraduate researcher at DGIST CTA Lab (Computational Theory and Applications).",
+      ko: "DGIST CTA Lab(계산 이론 및 응용 연구실)에서 학부연구생으로 알고리즘 이론 분야를 연구했습니다.",
     },
     projectId: "dgist-cta-lab",
     externalLink: {
@@ -654,14 +669,14 @@ export const timeline: TimelineItem[] = [
     },
   },
   {
-    period: "Mar - Nov 2026",
-    dateRanges: [{ start: "2026-03", end: "2026-11" }],
+    period: "Mar - Dec 2026",
+    dateRanges: [{ start: "2026-03", end: "2026-12" }],
     title: { en: "2026 DGIST SNS Supporters", ko: "2026년 DGIST SNS 서포터즈" },
     category: { en: "Leadership & Activities", ko: "Leadership & Activities" },
     kind: "leadership",
     summary: {
-      en: "Leading team DGILOG in planning and producing official social media content for the 2026 DGIST SNS Supporters program.",
-      ko: "DGILOG 팀장으로 2026년 DGIST SNS 서포터즈의 공식 SNS 콘텐츠를 기획하고 제작하고 있습니다.",
+      en: "Led team DGILOG in planning and producing official social media content for the 2026 DGIST SNS Supporters program.",
+      ko: "DGILOG 팀장으로 2026년 DGIST SNS 서포터즈의 공식 SNS 콘텐츠를 기획하고 제작했습니다.",
     },
     projectId: "dgist-sns-supporters",
   },

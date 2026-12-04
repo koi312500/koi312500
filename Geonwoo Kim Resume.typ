@@ -220,9 +220,9 @@
   [DGIST CTA Lab],
   role: [Undergraduate Researcher],
   subtitle: [Computational Theory and Applications Lab],
-  date: [Sep 2026 - Present],
+  date: [Sep - Dec 2026],
   body: bullets((
-    [Participating in research on algorithm theory.],
+    [Participated in research on algorithm theory.],
   )),
 )
 
@@ -361,6 +361,13 @@
 #pagebreak()
 
 #section("HONORS AND AWARDS", first: true)
+
+#entry(
+  [Scholarship Recipient],
+  subtitle: link("http://www.sffl.or.kr/")[The Scholarship Foundation for Future Leaders],
+  aside: [2026],
+  gap: 8pt,
+)
 
 #entry(
   [National and Regional Awards - Korea Olympiad in Informatics (KOI)],
