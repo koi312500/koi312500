@@ -363,8 +363,8 @@
 #section("HONORS AND AWARDS", first: true)
 
 #entry(
-  [Scholarship Recipient],
-  subtitle: link("http://www.sffl.or.kr/")[The Scholarship Foundation for Future Leaders],
+  link("http://www.sffl.or.kr/")[Scholarship Recipient, The Scholarship Foundation for Future Leaders],
+  subtitle: [Supports undergraduates with clear study plans and potential to contribute to society.],
   aside: [2026 - Present],
   gap: 8pt,
 )
