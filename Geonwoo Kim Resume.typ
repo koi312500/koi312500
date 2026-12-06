@@ -314,20 +314,6 @@
   )),
 )
 
-#entry(
-  [ARKit Indoor Navigation for Visually Impaired Users],
-  role: [Developer],
-  subtitle: details(
-    [iOS Prototype for Spatial Mapping and Audio Route Guidance],
-    [Accessibility-Aware Indoor Navigation],
-  ),
-  date: [Jun 2024 - Sep 2024],
-  body: bullets((
-    [Constructed a 3D graph from ARKit spatial anchors and implemented #raw("A*") pathfinding with accessibility-aware edge weights for step-by-step audio navigation.],
-    [Mapped and repeatedly tested dozens of points in a school building, refining coordinate handling and calibration to reduce sensor-induced routing errors.],
-  )),
-)
-
 #section("LEADERSHIP AND ACTIVITIES")
 
 #entry(
