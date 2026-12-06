@@ -122,7 +122,6 @@ const projectOrder = [
   "dshstack",
   "3dgs",
   "snowmix",
-  "arkit",
   "stable-diffusion",
   "dgist",
   "jane-street-fttp-2026",
@@ -429,39 +428,6 @@ export const projects: Project[] = [
       },
     ],
     stack: ["Python", "3DGS", "PSNR", "SSIM", "LPIPS"],
-  },
-  {
-    id: "arkit",
-    title: {
-      en: "Accessible Indoor Navigation for Visually Impaired Users",
-      ko: "시각장애인을 위한 실내 내비게이션",
-    },
-    period: "Jun - Sep 2024",
-    category: { en: "Accessible indoor navigation", ko: "접근성 실내 내비게이션" },
-    role: { en: "Developer", ko: "개발자" },
-    summary: {
-      en: "A mobile platform designed to help visually impaired users navigate complex buildings without GPS or installed beacons.",
-      ko: "GPS나 별도 비콘 없이 시각장애인이 복잡한 실내 공간을 이동할 수 있도록 설계한 모바일 내비게이션 플랫폼입니다.",
-    },
-    outcome: {
-      en: "Implemented image-based positioning, AR arrows, audio directions, and elevator-prioritized accessible routes.",
-      ko: "이미지 기반 위치 인식, AR 화살표, 음성 안내와 엘리베이터 우선 접근성 경로를 구현했습니다.",
-    },
-    cardOutcome: {
-      en: "Image positioning · AR/audio guidance · accessible routes",
-      ko: "이미지 위치 인식 · AR/음성 안내 · 접근성 경로",
-    },
-    details: [
-      {
-        en: "Users can photograph indoor landmarks to build and edit a multi-floor map without specialist equipment; the map and image anchors are then distributed through a web server.",
-        ko: "사용자가 실내 표지물을 촬영해 전문 장비 없이 다층 지도를 만들고 수정할 수 있으며, 지도와 이미지 앵커는 웹 서버를 통해 배포됩니다.",
-      },
-      {
-        en: "During navigation, the app recognizes the current position, calculates a route, displays AR arrows with distance and direction, provides spoken guidance, and signals arrival.",
-        ko: "내비게이션 실행 중 현재 위치를 인식하고 경로를 계산한 뒤 거리·방향과 AR 화살표, 음성 길안내를 제공하고 도착을 알립니다.",
-      },
-    ],
-    stack: ["Swift", "SwiftUI", "ARKit", "Node.js", "Next.js"],
   },
   {
     id: "gpt-mmpi2",
@@ -836,21 +802,6 @@ export const timeline: TimelineItem[] = [
       ko: "AI 기반 브라우저 접근성 프로젝트를 이끌어 전국 고등학교 동아리 소프트웨어 경진대회 동상을 수상했습니다.",
     },
     projectId: "snowmix",
-  },
-  {
-    period: "Jun - Sep 2024",
-    dateRanges: [{ start: "2024-06", end: "2024-09" }],
-    title: {
-      en: "Accessible Indoor Navigation for Visually Impaired Users",
-      ko: "시각장애인을 위한 실내 내비게이션",
-    },
-    category: { en: "Project", ko: "Project" },
-    kind: "project",
-    summary: {
-      en: "Built a mobile indoor navigation program that guides visually impaired users with spoken directions and elevator-prioritized accessible routes.",
-      ko: "시각장애인에게 음성 길안내와 엘리베이터 우선 접근성 경로를 제공하는 모바일 실내 내비게이션 프로그램을 개발했습니다.",
-    },
-    projectId: "arkit",
   },
   {
     period: "2023 - 2024",

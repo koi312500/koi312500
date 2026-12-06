@@ -4,7 +4,7 @@ export const workGroups = [
   {
     id: "project",
     title: { en: "Project", ko: "Project" },
-    projectIds: ["ep", "sangsaeng", "snowmix", "arkit"],
+    projectIds: ["ep", "sangsaeng", "snowmix"],
   },
   {
     id: "research",
